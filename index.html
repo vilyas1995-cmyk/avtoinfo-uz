@@ -1,52 +1,69 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AvtoInfo UZ — Автомобильный журнал Узбекистана: обслуживание, советы водителям и дороги</title>
 <meta name="description" content="Автомобильный журнал Узбекистана: обслуживание, советы водителям, эксплуатация массовых моделей и безопасность на дорогах.">
 <link rel="canonical" href="https://avtoinfo.uz/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="AvtoInfo UZ">
-<meta property="og:title" content="AvtoInfo UZ — Автомобильный журнал Узбекистана: обслуживание, советы водителям и дороги">
-<meta property="og:description" content="Автомобильный журнал Узбекистана: обслуживание, советы водителям, эксплуатация массовых моделей и безопасность на дорогах.">
-<meta property="og:url" content="https://avtoinfo.uz/">
-<meta property="og:locale" content="ru_RU">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AvtoInfo UZ", "url": "https://avtoinfo.uz/", "description": "Независимый автомобильный справочник Узбекистана: регламент технического обслуживания, эксплуатация популярных моделей и советы по безопасности в дороге.", "email": "redaktsiya@avtoinfo.uz", "mainEntityOfPage": "https://avtoinfo.uz/"}</script>
 <style>
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f5f5f4;color:#1c1917;line-height:1.66;}
-.container{max-width:980px;margin:0 auto;padding:0 18px;}
-.site-head{background:#1c1917;color:#fff;padding:18px 0;border-bottom:4px solid #ea580c;}
-.head-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
-.brand{color:#fff;text-decoration:none;font-size:23px;font-weight:800;letter-spacing:.02em;}
-.main-nav{display:flex;flex-wrap:wrap;gap:16px;}
-.main-nav a{color:#d6d3d1;text-decoration:none;font-size:14px;font-weight:600;}
-.main-nav a:hover{color:#fb923c;}
-.hero-box{background:#292524;color:#fff;padding:30px;border-radius:10px;margin:22px 0;}
-.hero-box h1{margin:0 0 8px;font-size:28px;} .hero-box p{margin:0 0 10px;color:#d6d3d1;}
-.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-bottom:28px;}
-.post-card{background:#fff;padding:22px;border-radius:8px;border:1px solid #e7e5e4;}
-.meta{font-size:12px;color:#ea580c;font-weight:800;text-transform:uppercase;margin-bottom:6px;}
-.post-card h2{margin:0 0 8px;font-size:18.5px;} .post-card h2 a{color:#1c1917;text-decoration:none;}
-.read-more{color:#ea580c;font-weight:700;text-decoration:none;font-size:14px;}
-.editorial-note{background:#fff;padding:24px;border-radius:8px;border:1px solid #e7e5e4;margin-bottom:44px;}
-.editorial-note h2{margin-top:0;font-size:20px;}
-.article-wrap{max-width:780px;margin:24px auto 60px;}
-.full-article{background:#fff;padding:32px;border-radius:8px;border:1px solid #e7e5e4;}
-.full-article h1{margin:0 0 12px;font-size:28px;line-height:1.28;}
-.full-article h2{font-size:20px;margin:24px 0 8px;color:#1c1917;}
-.byline{font-size:13px;color:#78716c;margin-bottom:18px;border-bottom:1px solid #e7e5e4;padding-bottom:10px;}
-.chart-box{margin:20px 0;padding:14px;background:#fafaf9;border:1px solid #e7e5e4;border-radius:6px;}
-.crumbs{font-size:13px;color:#78716c;margin-bottom:12px;} .crumbs a{color:#ea580c;text-decoration:none;}
-.related-box{background:#fff7ed;border:1px solid #fed7aa;padding:18px 22px;border-radius:8px;margin-top:20px;} .related-box a{color:#c2410c;text-decoration:none;}
-.site-foot{background:#1c1917;color:#a8a29e;padding:22px 0;text-align:center;font-size:13px;}
-.foot-links{margin-top:8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;}
-.foot-links a{color:#fb923c;text-decoration:none;}
+*{box-sizing:border-box}
+body{margin:0;background:#fefefe;color:#1f2937;font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;line-height:1.68;font-size:16px}
+a{color:#166534;text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto;display:block}
+.avt-shell{max-width:760px;margin:0 auto;padding:0 20px}
+.avt-hdr{background:#f4f6f4;color:#1f2937;border-bottom:1px solid #d9e2da;padding:16px 0}
+.avt-hdrin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+.avt-logo{font-family:Georgia, 'Times New Roman', serif;font-size:21px;font-weight:700;color:#1f2937;text-decoration:none}
+.avt-nav{display:flex;flex-wrap:wrap;gap:16px;font-size:14px}
+.avt-nav a{color:#1f2937;opacity:.9}
+.avt-banner{background:#f4f6f4;border:1px solid #d9e2da;border-radius:10px;padding:24px;margin:24px 0}
+.avt-banner h1{font-family:Georgia, 'Times New Roman', serif;margin:0 0 10px;font-size:28px;line-height:1.25}
+.avt-bpic{border-radius:8px;overflow:hidden;margin-top:14px;max-height:360px;object-fit:cover;width:100%}
+.avt-body{margin:24px 0 40px}
+.avt-entry{background:#f4f6f4;border:1px solid #d9e2da;border-radius:8px;padding:18px}
+.avt-entry h2, .avt-entry h3{font-family:Georgia, 'Times New Roman', serif;margin:0 0 8px;font-size:19px;line-height:1.3}
+.avt-thumb{border-radius:6px;width:100%;height:175px;object-fit:cover;margin-bottom:12px}
+.avt-info{font-size:13px;opacity:.72;margin:6px 0 10px}
+.avt-side{background:#f4f6f4;border:1px solid #d9e2da;border-radius:8px;padding:18px;font-size:14px}
+.avt-side ul{padding-left:18px;margin:8px 0}
+.avt-side li{margin:6px 0}
+.avt-post{background:#fff;border:1px solid #d9e2da;border-radius:10px;padding:28px}
+.avt-post h1{font-family:Georgia, 'Times New Roman', serif;font-size:30px;line-height:1.22;margin:0 0 12px}
+.avt-post h2{font-family:Georgia, 'Times New Roman', serif;font-size:22px;margin:26px 0 10px;border-bottom:1px solid #d9e2da;padding-bottom:6px}
+.avt-post h3{font-family:Georgia, 'Times New Roman', serif;font-size:18px;margin:18px 0 8px}
+.avt-post table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+.avt-post th, .avt-post td{border:1px solid #d9e2da;padding:9px 11px;text-align:left}
+.avt-post th{background:#f4f6f4}
+.avt-picbox{margin:20px 0}
+.avt-picbox img{border-radius:8px;width:100%;max-height:460px;object-fit:cover}
+.avt-picbox figcaption{font-size:13px;opacity:.72;margin-top:6px}
+.avt-note{background:#f4f6f4;border-left:4px solid #166534;padding:14px 16px;margin:18px 0;border-radius:4px;font-size:14px}
+.avt-more{display:inline-block;margin-top:8px;font-weight:600;font-size:14px}
+.avt-bottom{border-top:1px solid #d9e2da;background:#f4f6f4;padding:22px 0;margin-top:44px;font-size:14px}
+.avt-botin{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+.avt-botnav{display:flex;flex-wrap:wrap;gap:14px}
+.avt-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+@media(max-width:820px){.avt-body,.avt-items,.avt-banner,.avt-entry{grid-template-columns:1fr!important}}
+
 </style>
 </head>
 <body>
-<header class="site-head"><div class="container head-inner"><a class="brand" href="/">AvtoInfo UZ</a><nav class="main-nav"><a href="/">Главная</a><a href="/podgotovka-avto-k-zime-tashkent.html">Зимнее ТО</a><a href="/chevrolet-cobalt-ekspluatatsiya-uzbekistan.html">Cobalt</a><a href="/ekonomichnoe-vozhdenie-v-gorode.html">Экономия</a><a href="/about/">О портале</a></nav></div></header>
-<main class="container"><section class="hero-box"><h1>AvtoInfo UZ</h1><p>Независимый автомобильный справочник Узбекистана: сезонное обслуживание, эксплуатация популярных седанов, снижение расхода топлива и проверка подержанных машин перед покупкой.</p></section><section class="feed"><article class="post-card"><div class="meta">Обслуживание · 07.12.2026</div><h2><a href="/podgotovka-avto-k-zime-tashkent.html">Подготовка автомобиля к зиме в Ташкенте: 7 обязательных проверок</a></h2><p>Аккумулятор, плотность антифриза, щётки стеклоочистителя и давление в шинах — что стоит проверить до первых заморозков.</p><a class="read-more" href="/podgotovka-avto-k-zime-tashkent.html">Читать →</a></article><article class="post-card"><div class="meta">Обзоры · 02.12.2026</div><h2><a href="/chevrolet-cobalt-ekspluatatsiya-uzbekistan.html">Chevrolet Cobalt в Узбекистане: плюсы, расход и регламент ТО</a></h2><p>Почему Cobalt остаётся самым массовым седаном на дорогах страны, на каком пробеге менять масло в АКПП и как беречь двигатель.</p><a class="read-more" href="/chevrolet-cobalt-ekspluatatsiya-uzbekistan.html">Читать →</a></article><article class="post-card"><div class="meta">Советы · 19.09.2026</div><h2><a href="/ekonomichnoe-vozhdenie-v-gorode.html">Как снизить расход топлива в городских пробках на 15–20%</a></h2><p>Плавный разгон, контроль давления в колёсах и прогнозирование обстановки на перекрёстках без потери средней скорости.</p><a class="read-more" href="/ekonomichnoe-vozhdenie-v-gorode.html">Читать →</a></article><article class="post-card"><div class="meta">Безопасность · 14.05.2026</div><h2><a href="/chto-dolzhno-byt-v-bagazhnike-avto.html">Обязательный набор в багажнике водителя: аптечка, огнетушитель и знак</a></h2><p>Полный чек-лист предметов, которые требуются по действующим правилам дорожного движения и выручают на загородной трассе.</p><a class="read-more" href="/chto-dolzhno-byt-v-bagazhnike-avto.html">Читать →</a></article><article class="post-card"><div class="meta">Покупка авто · 18.11.2025</div><h2><a href="/kak-vybrat-pervyy-avtomobil-novichku.html">Как выбрать первый автомобиль начинающему водителю в Узбекистане</a></h2><p>На что смотреть при покупке машины с пробегом: проверка геометрии кузова, юридических ограничений и стоимости регулярного сервиса.</p><a class="read-more" href="/kak-vybrat-pervyy-avtomobil-novichku.html">Читать →</a></article></section><section class="editorial-note"><h2>Практический фокус редакции на климат и дороги региона</h2><p>Эксплуатация автомобиля в Узбекистане имеет выраженную специфику: длительное жаркое лето с температурой воздуха выше +40 °C, пыльные загородные магистрали, частые короткие поездки в плотном городском трафике и контрастные ночные похолодания зимой. Из-за таких тяжёлых условий моторное масло, воздушные фильтры и резинотехнические детали изнашиваются заметно быстрее усреднённых паспортных сроков, рассчитанных на мягкий европейский климат.</p><p>На страницах AvtoInfo UZ мы собираем проверенные регламенты регулярного обслуживания, пошаговые чек-листы предзимней диагностики, разборы типичных поломок ходовой части и практические советы для повседневных поездок. Все рекомендации основаны на реальном сервисном опыте мастеров СТО и открытых технических требованиях автопроизводителей к жидкостям и расходникам.</p><p>Мы также уделяем внимание юридической и технической проверке подержанных автомобилей на вторичном рынке: грамотная диагностика двигателя, коробки передач и кузова перед передачей задатка экономит владельцу месяцы последующего ремонта. Профилактика простых узлов — от чистоты радиаторов до проверки давления в запасном колесе — напрямую определяет надёжность каждой поездки. Соблюдение базовых регламентов снижает вероятность внезапной поломки на загородной трассе, уменьшает средний расход топлива и помогает сохранять высокую остаточную стоимость машины при перепродаже через несколько лет.</p><p>Ознакомиться с принципами нашей работы можно в разделе о редакции, направить уточнения по материалам — через страницу контактов, а прочитать о правилах приватности — в политике конфиденциальности сайта.</p></section></main>
-<footer class="site-foot"><div class="container"><div>© 2026 AvtoInfo.uz — Автомобильный справочник</div><div class="foot-links"><a href="/about/">О проекте</a><a href="/contacts/">Контакты</a><a href="/privacy/">Конфиденциальность</a></div></div></footer>
+<header class="avt-hdr">
+  <div class="avt-shell avt-hdrin">
+    <a class="avt-logo" href="/">AvtoInfo UZ</a>
+    <nav class="avt-nav"><a href="/">Главная</a><a href="/info/">О проекте</a><a href="/kontakty/">Контакты</a></nav>
+  </div>
+</header>
+<div class="avt-shell">
+<section class="avt-banner"><h1>AvtoInfo UZ</h1><p>Автомобильный журнал Узбекистана: обслуживание, советы водителям, эксплуатация массовых моделей и безопасность на дорогах.</p><img class="avt-bpic" src="/images/avtoinfo-1.webp" alt="AvtoInfo UZ" width="1080" height="719"></section><main class="avt-body"><section class="avt-items"><article class="avt-entry"><a href="/chevrolet-cobalt-ekspluatatsiya-uzbekistan.html"><img class="avt-thumb" src="/images/avtoinfo-2.webp" alt="Chevrolet Cobalt в Узбекистане: плюсы, расход и регламент ТО" loading="lazy"></a><h2><a href="/chevrolet-cobalt-ekspluatatsiya-uzbekistan.html">Chevrolet Cobalt в Узбекистане: плюсы, расход и регламент ТО</a></h2><div class="avt-info">Тимур Каримов · 03/12/2026</div><p>Обзоры · 02.12.2026 Автор: Фарход Ибрагимов Простая энергоёмкая подвеска, высокий дорожный просвет, доступность комплектующих в любом регионе и просторный багажник о…</p><a class="avt-more" href="/chevrolet-cobalt-ekspluatatsiya-uzbekistan.html">Открыть материал →</a></article><article class="avt-entry"><a href="/chto-dolzhno-byt-v-bagazhnike-avto.html"><img class="avt-thumb" src="/images/avtoinfo-3.webp" alt="Обязательный набор в багажнике водителя: аптечка, огнетушитель и знак" loading="lazy"></a><h2><a href="/chto-dolzhno-byt-v-bagazhnike-avto.html">Обязательный набор в багажнике водителя: аптечка, огнетушитель и знак</a></h2><div class="avt-info">Бахтиёр Назаров · 26/11/2026</div><p>Безопасность · 14.05.2026 Автор: Фарход Ибрагимов Грамотная комплектация багажника — это вопрос не только спокойного прохождения проверки документов или ежегодного т…</p><a class="avt-more" href="/chto-dolzhno-byt-v-bagazhnike-avto.html">Открыть материал →</a></article><article class="avt-entry"><a href="/ekonomichnoe-vozhdenie-v-gorode.html"><img class="avt-thumb" src="/images/avtoinfo-1.webp" alt="Как снизить расход топлива в городских пробках на 15–20%" loading="lazy"></a><h2><a href="/ekonomichnoe-vozhdenie-v-gorode.html">Как снизить расход топлива в городских пробках на 15–20%</a></h2><div class="avt-info">Алексей Петров · 13/11/2026</div><p>Советы · 19.09.2026 Автор: Фарход Ибрагимов Резкие старты с перекрёстка с последующим жёстким торможением перед хвостом следующей пробки увеличивают городской расход…</p><a class="avt-more" href="/ekonomichnoe-vozhdenie-v-gorode.html">Открыть материал →</a></article><article class="avt-entry"><h2><a href="/kak-vybrat-pervyy-avtomobil-novichku.html">Как выбрать первый автомобиль начинающему водителю в Узбекистане</a></h2><div class="avt-info">Тимур Каримов · 03/11/2026</div><p>Покупка авто · 18.11.2025 Автор: Фарход Ибрагимов Покупка первого автомобиля часто сопровождается желанием взять максимально редкую, эффектную или мощную модель на в…</p><a class="avt-more" href="/kak-vybrat-pervyy-avtomobil-novichku.html">Открыть материал →</a></article><article class="avt-entry"><h2><a href="/podgotovka-avto-k-zime-tashkent.html">Подготовка автомобиля к зиме в Ташкенте: 7 обязательных проверок</a></h2><div class="avt-info">Бахтиёр Назаров · 17/11/2026</div><p>Обслуживание · 07.12.2026 Автор: Фарход Ибрагимов Даже в относительно мягком климате Ташкента и долинных областей ночные заморозки, ледяной дождь и утренний гололёд …</p><a class="avt-more" href="/podgotovka-avto-k-zime-tashkent.html">Открыть материал →</a></article><article class="avt-entry"><h2><a href="/voprosy-i-otvety.html">Частые вопросы (FAQ)</a></h2><div class="avt-info">Алексей Петров · 09/10/2026</div><p>В этом разделе собраны ответы на вопросы, которые чаще всего задают читатели AvtoInfo UZ . Мы обновляем подборку по мере изменения практики и нормативных требований …</p><a class="avt-more" href="/voprosy-i-otvety.html">Открыть материал →</a></article></section></main>
+</div>
+<footer class="avt-bottom">
+  <div class="avt-shell avt-botin">
+    <div>© 2026 AvtoInfo UZ</div>
+    <div class="avt-botnav"><a href="/">Главная</a><a href="/info/">О проекте</a><a href="/kontakty/">Контакты</a><a href="/soglashenie/">Политика</a></div>
+  </div>
+</footer>
 </body>
 </html>
